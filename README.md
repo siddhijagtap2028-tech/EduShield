@@ -1,7 +1,7 @@
 #  EduShield — verifying trust, one login at a time.
 
 **PS 12 · SDG 4 (Quality Education) & SDG 16 (Peace, Justice & Strong Institutions)**
-**Team Innovix** — N. Preeti, Siddhi, Siddhi Jagtap, Akshada Thube · AIT, Pune
+**Team Innovix** — N. Preeti, Siddhi, Siddhi Jagtap, Akshada Thube ,Aarya Kale · AIT, Pune
 
 ## Problem
 
